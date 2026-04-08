@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-b from-slate-900 to-slate-950 text-white;
+  }
+}
+
+.pressure-good {
+  @apply text-emerald-400;
+}
+
+.pressure-warning {
+  @apply text-amber-400;
+}
+
+.pressure-danger {
+  @apply text-red-400;
+}
